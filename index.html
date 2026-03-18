@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-hant-tw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>失落之鄉 — Hometown of Lost</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Serif+TC:wght@300;400;600;700;900&family=Cinzel+Decorative:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a class="nav-logo" href="#">失落之鄉</a>
+  <ul class="nav-links">
+    <li><a href="#worldview">世界觀</a></li>
+    <li>
+      <a class="nav-dropdown-trigger" href="pages/card.html" aria-haspopup="true" aria-expanded="false">
+        卡牌系列 <span class="caret">▾</span>
+      </a>
+      <div class="nav-dropdown" role="menu" aria-label="卡牌系列子選單">
+        <a href="pages/card.html">全部系列</a>
+        <a href="pages/001.html">殺戮革命系列</a>
+        <a href="pages/002.html">無國界旅團系列</a>
+        <a href="pages/003.html">德魯伊聯合部族系列</a>
+        <a href="pages/004.html">百鬼夜行物語系列</a>
+        <a href="pages/005.html">創世龍的後裔系列</a>
+        <a href="pages/006.html">永夜族領土系列</a>
+        <a href="pages/007.html">月神淨土系列</a>
+        <a href="pages/008.html">盛大魔法師系列</a>
+        <a href="pages/009.html">鋼鐵核心系列</a>
+        <a href="pages/010.html">破陣兵團系列</a>
+      </div>
+    </li>
+    <li><a href="#rules">遊戲規則</a></li>
+    <li><a href="#story">背景故事</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Hometown of Lost · Trading Card Game</p>
+    <img class="hero-logo" src="pages/images/logo.png" alt="失落之鄉">
+    <p class="hero-subtitle">HOMETOWN OF LOST</p>
+    <p class="hero-desc">
+      諸神黃昏之際，英靈相互召喚。<br>
+      在信仰消逝的世界，成為最後的召喚師。
+    </p>
+    <div class="hero-cta">
+      <a href="#rules" class="btn-epic btn-primary-epic">開始遊戲 ▶</a>
+      <a href="#story" class="btn-epic btn-ghost-epic">探索世界</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">SCROLL</span>
+  </div>
+</section>
+
+<!-- WORLDVIEW -->
+<section class="worldview-section" id="worldview">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Lore & Universe</span>
+      <h2 class="section-title">宏大的世界觀</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+    <div class="worldview-grid">
+      <div class="worldview-text-block reveal">
+        <p class="worldview-quote">
+          靈脈龍在宇宙漂泊中創造了地球，月神族的吉祥天與靈脈龍相戀，卻遭帝釋天設下詛咒——後代失去神龍血脈之力，成為人類與龍人族的祖先。<br><br>
+          十六個部族在各地建立文明，清淨天創造了神界與冥界引渡亡魂。人類死後被祭典追奉者可飛升為日神族，卻因東方文明拋棄信仰而逐漸失去力量。<br><br>
+          機械同步者從宇宙追殺而來，屠殺龍人族。靈脈龍與吉祥天出面應戰，雙雙殞命。英雄之神「魯」在世界各地挑選召喚師——賦予他們召喚記憶中任何生靈的能力，共同對抗黑暗。
+        </p>
+      </div>
+      <div class="worldview-cards reveal">
+        <div class="lore-card">
+          <div class="lore-card-title">十六部族</div>
+          <div class="lore-card-text">月上族、永夜族、日向族、天童族、修羅族、德魯伊族、夏人族等十一個人類部落，以及龍爪、龍牙、龍鱗、龍翼四大龍人部族，構成文明的源頭。</div>
+        </div>
+        <div class="lore-card">
+          <div class="lore-card-title">東西方衝突</div>
+          <div class="lore-card-text">西方受龍人族影響，專注魔法而不追求科技。東方極力發展科技，果斷拋棄信仰，導致日神族力量消逝、憤而成魔。</div>
+        </div>
+        <div class="lore-card">
+          <div class="lore-card-title">召喚師體系</div>
+          <div class="lore-card-text">清淨天分裂出的神格——英雄之神「魯」，在各地選定人類賦予召喚之力。其中以德魯伊人賽勒斯最為知名，集結龍人、獸人與各族共抗魔族。</div>
+        </div>
+        <div class="lore-card">
+          <div class="lore-card-title">三界並立</div>
+          <div class="lore-card-text">清淨天創造了神界與冥界，亡魂在冥界等待轉生。被祭典追奉的人類可飛升為日神族，而赫勒爾以冥界為基地，徵召亡魂化為魔軍。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="rules-section" id="rules">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Game Rules</span>
+      <h2 class="section-title">遊戲規則</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+    <div class="rules-layout">
+      <div class="rules-nav">
+        <a class="rules-nav-item active" onclick="showRule('overview', this)">機制介紹</a>
+        <a class="rules-nav-item" onclick="showRule('round', this)">回合流程</a>
+        <a class="rules-nav-item" onclick="showRule('summon', this)">召喚流程</a>
+        <a class="rules-nav-item" onclick="showRule('combat', this)">戰鬥流程</a>
+        <a class="rules-nav-item" onclick="showRule('useeffect', this)">使用效果流程</a>
+        <a class="rules-nav-item" onclick="showRule('basic', this)">基本規則</a>
+        <a class="rules-nav-item" onclick="showRule('fightrules', this)">戰鬥規則</a>
+        <a class="rules-nav-item" onclick="showRule('effectrules', this)">效果規則</a>
+        <a class="rules-nav-item" onclick="showRule('prep', this)">遊戲準備</a>
+        <a class="rules-nav-item" onclick="showRule('end', this)">遊戲結束</a>
+      </div>
+      <div class="rules-content-area">
+
+        <!-- 機制介紹 -->
+        <div class="rules-block visible" id="rule-overview">
+          <div class="rules-block-title">機制介紹</div>
+          <div class="rules-block-body">
+            <div style="text-align:center; margin-bottom:2rem;">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/b0iMPm0CWow?si=1M-nbEYzJXuLo4EQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            失落之鄉是一款雙人對戰集換式卡牌遊戲。每位玩家擔任召喚師，操控英靈、使用事件卡和器物卡，與對手展開策略性對決。
+          </div>
+          <div class="rules-grid">
+            <div class="rules-chip"><strong>場地系統</strong>手牌・牌組・英靈區・事物區・冥界</div>
+            <div class="rules-chip"><strong>英靈召喚系統</strong>直接召喚・混合召喚・特殊召喚</div>
+            <div class="rules-chip"><strong>事物區系統</strong>事件卡・長期事件卡・器物卡</div>
+            <div class="rules-chip"><strong>戰鬥系統</strong>力量比較判定・特殊攻擊・英靈扣血判定</div>
+          </div>
+          <div class="rules-block-body" style="margin-top:2rem;">
+            <strong style="color:var(--gold); font-size:1.05rem;">雙方各自的場地</strong><br><br>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><img src="pages/images/場地桌墊 數字指示.jpg"></td>
+                <td valign="top">
+                  <p><b>1：牌組。</b>放置背面朝上的牌組卡堆。</p>
+                  <p><b>2：英靈區。</b>有6格，前鋒區和後衛區各3格。用來放置英靈卡的地方。</p>
+                  <p><b>3：事物區。</b>有4格。放置事件卡和器物卡的地方。</p>
+                  <p><b>4：冥界。</b>因效果或戰鬥離開場上的英靈、持有者離開場上的器物卡和事件卡使用完的去處。</p>
+                  <p><b>5：場地區。</b>由首回合執行者放置場地卡，雙方都能使用該卡片效果。</p>
+                  <p><b>6：玩家生命。</b>初始生命為30，整場對局不可超過該上限。</p>
+                  <p><b>7：玩家靈力。</b>初始靈力為15，每回合抽牌開始回合時會重置為15。</p>
+                  <p><b>EX：手牌。</b>透過從每回合從牌組抽牌來增加手牌數。</p>
+                </td>
+              </tr>
+            </table>
+            <br>
+            <strong style="color:var(--gold); font-size:1.05rem;">英靈卡介紹</strong><br><br>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><img src="pages/images/英靈卡各位置.png"></td>
+                <td valign="top">
+                  <p><b>1：卡名。</b>記載該卡片的名字。</p>
+                  <p><b>2：系列名。</b>記載該卡片為哪個系列。</p>
+                  <p><b>3：召喚條件。</b>英靈召喚至主人場上英靈區的條件。</p>
+                  <p><b>4：等級。</b>等級一到三的英靈可以無條件直接召喚。</p>
+                  <p><b>5：種族屬性。</b>英靈被歸類為某種種族屬性。</p>
+                  <p><b>6：元素屬性。</b>英靈被歸類為某項元素屬性。</p>
+                  <p><b>7：特殊攻擊類型和力量值。</b></p>
+                  <p><b>8：生命上限。</b></p>
+                  <p><b>9：技能名字。</b></p>
+                  <p><b>10：技能效果和使用條件。</b></p>
+                </td>
+              </tr>
+            </table>
+            <br>
+            <strong style="color:var(--gold); font-size:1.05rem;">特殊攻擊類型</strong><br><br>
+            特殊攻擊能夠讓部分英靈卡擁有更強的攻擊能力。在「戰鬥比較階段」中選擇「觸發特殊攻擊」後，從手牌選擇將1張同樣特殊攻擊類型的英靈送入冥界作為代價。<br><br>
+            <img src="pages/images/無.png" style="width:32px; vertical-align:middle;"> <b>無</b>：表示該英靈卡沒有特殊攻擊。<br>
+            <img src="pages/images/貫穿.png" style="width:32px; vertical-align:middle;"> <b>貫穿</b>：攻擊者會對攻擊對象後方的英靈一同攻擊。<br>
+            <img src="pages/images/散射.png" style="width:32px; vertical-align:middle;"> <b>散射</b>：攻擊者會對攻擊對象所處橫排的英靈一同攻擊。<br>
+            <img src="pages/images/暴擊.png" style="width:32px; vertical-align:middle;"> <b>暴擊</b>：攻擊者會提升1.5倍的力量來和攻擊對象進行力量比較。<br><br>
+            <strong style="color:var(--gold); font-size:1.05rem;">元素與種族</strong><br><br>
+            由左至右為水火木土氣光暗<br>
+            <img src="pages/images/水.png" style="width:36px;"><img src="pages/images/火.png" style="width:36px;"><img src="pages/images/木.png" style="width:36px;"><img src="pages/images/土.png" style="width:36px;"><img src="pages/images/氣.png" style="width:36px;"><img src="pages/images/光.png" style="width:36px;"><img src="pages/images/暗.png" style="width:36px;"><br>
+            由左至右為人神魔蟲獸妖龍機<br>
+            <img src="pages/images/人.png" style="width:36px;"><img src="pages/images/神.png" style="width:36px;"><img src="pages/images/魔.png" style="width:36px;"><img src="pages/images/蟲.png" style="width:36px;"><img src="pages/images/獸.png" style="width:36px;"><img src="pages/images/妖.png" style="width:36px;"><img src="pages/images/龍.png" style="width:36px;"><img src="pages/images/機.png" style="width:36px;"><br><br>
+            <strong style="color:var(--gold); font-size:1.05rem;">事件卡介紹</strong><br><br>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><img src="pages/images/事件卡各位置.png"></td>
+                <td valign="top">
+                  <p><b>1：卡名。</b>記載該卡片的名字。</p>
+                  <p><b>2：系列名。</b>記載該卡片為哪個系列。</p>
+                  <p><b>3：事件卡類型。</b>有分為事件卡跟長期事件卡。</p>
+                  <p><b>4：</b>記載效果和使用條件。</p>
+                </td>
+              </tr>
+            </table>
+            <br>
+            <strong style="color:var(--gold); font-size:1.05rem;">器物卡介紹</strong><br><br>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><img src="pages/images/器物卡各位置.png"></td>
+                <td valign="top">
+                  <p><b>1：卡名。</b>記載該卡片的名字。</p>
+                  <p><b>2：系列名。</b>記載該卡片為哪個系列。</p>
+                  <p><b>3：器物卡類型。</b>表示該卡片為器物卡的圖案。</p>
+                  <p><b>4：持有條件。</b>該器物卡裝備給英靈的條件。</p>
+                  <p><b>5：</b>記載器物卡的效果和使用條件。</p>
+                </td>
+              </tr>
+            </table>
+            <br>
+            <strong style="color:var(--gold); font-size:1.05rem;">場地卡介紹</strong><br><br>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><img src="pages/images/場地卡各位置.png"></td>
+                <td valign="top">
+                  <p><b>1：卡名。</b>記載該卡片的名字。</p>
+                  <p><b>2：場地卡類型。</b>表示該卡片為場地卡的圖案。</p>
+                  <p><b>3：</b>記載場地卡的效果和使用條件。</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- 回合流程 -->
+        <div class="rules-block" id="rule-round">
+          <div class="rules-block-title">回合流程</div>
+          <div class="rules-block-body">
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">召喚階段</b></td>
+                <td valign="top">
+                  抽1張牌組上方卡片來開始召喚階段，此階段可以召喚英靈、覆蓋（背面朝上）放置事件卡和器物卡。<br>
+                  <b>若此階段沒有卡片效果記載特別條件，則只有該回合的執行者才能使用卡片效果。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">布陣階段</b></td>
+                <td valign="top">
+                  回合執行者將前鋒區和後衛區的英靈任意調整位置。<br>
+                  <b>此階段雙方無法使用卡片效果。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥階段</b></td>
+                <td valign="top">
+                  戰鬥意願階段 → 戰鬥對象階段 → 戰鬥比較階段 → 戰鬥結算階段 → 戰鬥結束階段
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">結束階段</b></td>
+                <td valign="top">
+                  執行回合的玩家將執行回合權交給對手玩家。<br>
+                  <b>此階段無法使用卡片效果，但先前使用的效果有記載在此階段要處理後續效果的話，則處理之。</b>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- 召喚流程 -->
+        <div class="rules-block" id="rule-summon">
+          <div class="rules-block-title">召喚流程</div>
+          <div class="rules-block-body">
+            <b>步驟一：</b>從手牌選擇符合召喚條件或是無條件的英靈。若是有卡片效果指定從其他處召喚，則接續第二步。
+            <div class="rules-step-arrow">▼</div>
+            <b>步驟二：</b>若召喚條件有需要代價，則將所需代價進行處理；若無需代價則跳到第三步。此時雙方無法使用卡片效果。
+            <div class="rules-step-arrow">▼</div>
+            <b>步驟三：</b>將召喚對象放置到我方前鋒區或後衛區，並且支付自己的靈力來為召喚對象補充生命值（無法超過對象的生命值上限）。上述結束後雙方可以使用卡片效果。
+          </div>
+          <div class="rules-block-body" style="margin-top:1.5rem;">
+            <strong style="color:var(--gold); font-size:1.05rem;">召喚方式的種類</strong>
+          </div>
+          <div class="rules-grid" style="margin-top:0.8rem;">
+            <div class="rules-chip"><strong>直接召喚</strong>從手牌選擇能直接召喚的對象放在場上來召喚，或是因卡片效果能從指定區域直接召喚指定英靈。能從手牌直接召喚的英靈的召喚條件為「無」。</div>
+            <div class="rules-chip"><strong>混合召喚</strong>從手牌選擇混合召喚的對象，將自己英靈區等級總和為對象等級的指定英靈都送入冥界區，然後從手牌把對象召喚到英靈區。素材的總剩餘生命會繼承給召喚對象。</div>
+            <div class="rules-chip"><strong>特殊召喚</strong>手牌中有英靈符合條件或時機，從手牌將其特殊召喚。</div>
+          </div>
+        </div>
+
+        <!-- 戰鬥流程 -->
+        <div class="rules-block" id="rule-combat">
+          <div class="rules-block-title">戰鬥流程</div>
+          <div class="rules-block-body">
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥意願階段</b></td>
+                <td valign="top">
+                  玩家選擇是否攻擊。首回合執行者只能選擇否。選擇否則跳到結束階段。<br>
+                  <b>此階段雙方無法使用卡片效果。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥對象階段</b></td>
+                <td valign="top">
+                  選擇我方場上1張英靈為「攻擊者」，以及對手場上1張英靈為「攻擊對象」。<br>
+                  <b>此階段要在攻擊者和攻擊對象選完後才能使用效果，效果處理完後銜接戰鬥比較階段。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥比較階段</b></td>
+                <td valign="top">
+                  攻擊者此時可選擇是否觸發特殊攻擊，之後攻擊者和攻擊對象計算力量，並且進行力量比較。<br>
+                  <b>此階段雙方無法使用卡片效果。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥結算階段</b></td>
+                <td valign="top">
+                  攻擊者的力量相比攻擊對象的力量，兩者力量的差值從攻擊對象的生命中扣除。若攻擊對象因為攻擊而生命歸零被送入冥界區時，攻擊對象稱為「被擊敗」。<br>
+                  若攻擊者的力量小於或等於攻擊對象，則攻擊對象不用損血。<br>
+                  若兩者力量相同，則會於此階段一起被送入冥界。<br>
+                  <b>上述處理完才能在此階段使用卡片效果。</b>
+                </td>
+              </tr>
+            </table>
+            <div class="rules-step-arrow">▼</div>
+            <table cellpadding="10">
+              <tr>
+                <td valign="top"><b style="font-size:1.05rem;">戰鬥結束階段</b></td>
+                <td valign="top">
+                  執行回合的玩家不想繼續攻擊，或無法繼續戰鬥階段則直接銜接結束階段。
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- 使用效果流程 -->
+        <div class="rules-block" id="rule-useeffect">
+          <div class="rules-block-title">使用卡片效果流程</div>
+          <div class="rules-block-body">
+            <b>步驟一：</b>先做使用前的所需動作，或等待描述的時機點。
+            <div class="rules-step-arrow">▼</div>
+            <b>步驟二：</b>宣告使用「對象卡名」效果的宣言。
+            <div class="rules-step-arrow">▼</div>
+            <b>步驟三：</b>在開始處理卡片效果前，雙方若有符合此時機的卡片效果要使用可以在這時機點使用。在此時使用卡片效果的行為稱為「連鎖使用」。同一張卡的效果不能連鎖使用在同一個連鎖中，要等此次效果處理完。若沒有卡片效果連鎖使用，則直接進行下一步驟。
+            <div class="rules-step-arrow">▼</div>
+            <b>步驟四：</b>開始處理使用宣言中的卡片效果。在連鎖使用的宣言中，越晚提出使用宣言則越先處理效果。此時直至這串連鎖的效果處理完之前，雙方無法宣言使用卡片效果。事件卡效果在處理完後，將從事物區送至冥界。
+          </div>
+        </div>
+
+        <!-- 基本規則 -->
+        <div class="rules-block" id="rule-basic">
+          <div class="rules-block-title">基本規則</div>
+          <div class="rules-block-body">
+            1. 玩家的戰場擁有6個英靈區（3個前鋒區和3個後衛區）、4個事物區、1個牌組區、1個冥界區。<br><br>
+            2. 牌組卡片數量限制為只能40張。<br><br>
+            3. 同名卡最多放3張於牌組。<br><br>
+            4. 一開始雙方玩家擁有30點生命值，以及15點靈力。<br><br>
+            5. 每一次回合的開始（從牌組抽牌），該回合執行者的靈力重置為15點。<br><br>
+            6. 英靈因為任何卡片效果而送入冥界，或成為召喚素材，亦或是被擊敗等形式而送入冥界區，都算做「被送入冥界區」。<br><br>
+            7. 只要事物區的卡片還處於覆蓋狀態，那就無法被判定為器物卡或事件卡，只能被視作為事物區的卡片。<br><br>
+            8. 雙方各自的回合開始時都算經過1個回合。除非卡片效果有註明只計算某方的回合。<br><br>
+            9. 1回合只能執行1次混合召喚。<br><br>
+            10. 靈力為0時則無法召喚。<br><br>
+            11. 冥界區的卡片都要正面朝上來堆疊。<br><br>
+            12. 場地卡的效果於同一回合內只能使用一次。
+          </div>
+        </div>
+
+        <!-- 戰鬥規則 -->
+        <div class="rules-block" id="rule-fightrules">
+          <div class="rules-block-title">戰鬥規則</div>
+          <div class="rules-block-body">
+            1. 1張英靈於1回合只能攻擊1次。<br><br>
+            2. 若是後衛區的前方（前鋒區）有英靈存在，則後衛區的英靈無法被選為攻擊對象。<br><br>
+            3. 被擊敗的英靈會被送入被擊敗那方的冥界區裡堆疊。<br><br>
+            4. 在「戰鬥比較階段」中選擇「觸發特殊攻擊」後，必須從手牌選擇將1張同樣特殊攻擊類型的英靈送入冥界作為代價。<br><br>
+            5. 每次任一方玩家有英靈被對手英靈擊殺時，會扣除該方玩家一點生命值。<br><br>
+            6. 當對手場上的前鋒區沒有英靈存在時，便能讓我方英靈直接攻擊對手，該英靈的力量值扣除在對手玩家的生命值。
+          </div>
+        </div>
+
+        <!-- 效果規則 -->
+        <div class="rules-block" id="rule-effectrules">
+          <div class="rules-block-title">效果規則</div>
+          <div class="rules-block-body">
+            1. 事物區的卡片從覆蓋狀態到翻開來使用卡片效果稱為「初次使用某對象的效果」。<br><br>
+            2. 事物區有空位，將事件卡背面放置上去，接著依照各張卡的使用條件去使用。欲要使用時，將事件卡從背面翻成正面，並發出使用某卡名的宣告。器物卡則是要先正面放置在器物區上，並宣告裝備給己方某英靈（此時不算使用），之後才能宣告使用其效果。<br><br>
+            3. 若事物區沒空位，則無法使用事件卡或裝備器物卡給英靈。<br><br>
+            4. 卡片效果敘述沒有「同名卡1回合只能使用1次」，代表同一個回合可以多次使用，但是必須等第一次的效果處理完。<br><br>
+            5. 卡片效果有記載「同名卡1回合只能使用1次」，代表同回合內，不得再次使用同名卡的效果。
+          </div>
+        </div>
+
+        <!-- 遊戲準備 -->
+        <div class="rules-block" id="rule-prep">
+          <div class="rules-block-title">遊戲準備</div>
+          <div class="rules-block-body">
+            1. 各自洗自己的牌組。牌組卡片數量必須為40張。<br><br>
+            2. 決定執行回合的先後順序。比如猜拳。<br><br>
+            3. 由首回合執行者決定是否放置自己的場地卡。<br><br>
+            4. 雙方各抽滿5張手牌，可以看自己的手牌，對手不能看。覺得手牌不滿意的一方，可以提出重抽起始手牌的意願，最多提出2次。提出方將所有手牌送回牌組，並且洗牌，之後從牌組重抽5張。<br><br>
+            5. 以上都完成後即開始。
+          </div>
+        </div>
+
+        <!-- 遊戲結束 -->
+        <div class="rules-block" id="rule-end">
+          <div class="rules-block-title">遊戲結束條件</div>
+          <div class="rules-block-body">
+            有任一方沒有生命時，便是那一方判輸。<br><br>
+            有任一方把牌組抽完的那一剎那，便是那一方判輸。<br><br>
+            合理規劃牌組的消耗速度，是取勝的關鍵之一。
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story-section" id="story">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Background Story</span>
+      <h2 class="section-title">創世神話</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+    <div class="story-timeline">
+      <div class="story-node">
+        <div class="story-card left">
+          <div class="story-card-title">宇宙漂泊</div>
+          <div class="story-card-text">靈脈龍在宇宙間漂泊，同時躲避機械同步者的追殺。來到太陽系後，疲憊不堪的他創造了地球，並在此進入漫長沉睡。</div>
+        </div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div></div>
+      </div>
+      <div class="story-node">
+        <div></div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div class="story-card right">
+          <div class="story-card-title">禁忌之戀</div>
+          <div class="story-card-text">一群人形生命體被藍色星球吸引而來，駐紮在月球之上。其中的吉祥天愛上了被喧嘩吵醒的靈脈龍，常私自前往地球相會。帝釋天震怒之下設下詛咒——後代將失去父母的神龍之力。</div>
+        </div>
+      </div>
+      <div class="story-node">
+        <div class="story-card left">
+          <div class="story-card-title">十六部族</div>
+          <div class="story-card-text">靈脈龍與吉祥天選出十四名人類和龍人子嗣，在地球各處建立文明。三名龍人在西方建立龍爪、龍牙、龍鱗三大部族，吉祥天帶領月上族定居西方。這十六個部落成為人類與龍人最早的聚落。</div>
+        </div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div></div>
+      </div>
+      <div class="story-node">
+        <div></div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div class="story-card right">
+          <div class="story-card-title">三界創生</div>
+          <div class="story-card-text">清淨天看破命運，耗費大量精神力創造了神界與冥界，讓亡魂在冥界等待轉世。他更分裂出一個神格——英雄之神「魯」，負責引渡靈魂、教導人類祭典。被追奉的亡者可飛升為日神族。</div>
+        </div>
+      </div>
+      <div class="story-node">
+        <div class="story-card left">
+          <div class="story-card-title">東西分裂</div>
+          <div class="story-card-text">西方受龍人族影響，以長壽與魔法聞名，卻無追求科技之欲。東方極力發展科技，果斷拋棄信仰，許多日神族失去力量——有的逐漸消逝，有的苟延殘喘。</div>
+        </div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div></div>
+      </div>
+      <div class="story-node">
+        <div></div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div class="story-card right">
+          <div class="story-card-title">龍人浩劫</div>
+          <div class="story-card-text">機械同步者追蹤至地球，僅憑一己之力屠殺了大半龍人族。靈脈龍與吉祥天出面迎戰，卻雙雙殞命。臨終前，靈脈龍將龍牙、龍爪、龍鱗分配給倖存的三大部族，作為守護之力。</div>
+        </div>
+      </div>
+      <div class="story-node">
+        <div class="story-card left">
+          <div class="story-card-title">判神崛起</div>
+          <div class="story-card-text">曾是日神族最強劍神的赫勒爾，因信仰式微而力量消逝。他帶領同樣面臨生存危機的日神族飲下自己的血化為魔族，以冥界為基地徵召亡魂，兩度入侵人間。</div>
+        </div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div></div>
+      </div>
+      <div class="story-node">
+        <div></div>
+        <div class="story-node-center"><div class="story-dot"></div></div>
+        <div class="story-card right">
+          <div class="story-card-title">召喚師覺醒</div>
+          <div class="story-card-text">英雄之神「魯」在各地選定召喚師，賦予他們召喚記憶中生靈的能力。德魯伊人賽勒斯受到魯的指引，集結龍人、獸人與各族力量，踏上驅逐魔族、拯救人間的旅途。</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top: 3rem;" class="reveal">
+      <a href="pages/story.html" class="btn-epic btn-ghost-epic">閱讀完整故事</a>
+    </div>
+  </div>
+</section>
+
+<!-- ELEMENTS -->
+<section class="elements-section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Attributes</span>
+      <h2 class="section-title">元素與種族</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+    <div class="attributes-grid reveal" aria-label="七大元素">
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/水.png" alt="水"><span class="attr-label">水</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/火.png" alt="火"><span class="attr-label">火</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/木.png" alt="木"><span class="attr-label">木</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/土.png" alt="土"><span class="attr-label">土</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/氣.png" alt="氣"><span class="attr-label">氣</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/光.png" alt="光"><span class="attr-label">光</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/暗.png" alt="暗"><span class="attr-label">暗</span></div>
+    </div>
+
+    <div class="attributes-grid races reveal" aria-label="八大種族">
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/人.png" alt="人"><span class="attr-label">人</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/神.png" alt="神"><span class="attr-label">神</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/魔.png" alt="魔"><span class="attr-label">魔</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/蟲.png" alt="蟲"><span class="attr-label">蟲</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/獸.png" alt="獸"><span class="attr-label">獸</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/妖.png" alt="妖"><span class="attr-label">妖</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/龍.png" alt="龍"><span class="attr-label">龍</span></div>
+      <div class="attr-btn"><img class="attr-icon" src="pages/images/機.png" alt="機"><span class="attr-label">機</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">失落之鄉</span>
+    <div class="footer-links">
+      <a href="#worldview">世界觀</a>
+      <a href="pages/card.html">卡牌系列</a>
+      <a href="#rules">遊戲規則</a>
+      <a href="#story">背景故事</a>
+      <a href="pages/card.html">卡牌圖鑑</a>
+      <a href="pages/tactics.html">打法教學</a>
+    </div>
+    <p class="footer-meta">
+      聯絡方式：<a class="footer-email" href="mailto:hometownoflost@gmail.com">hometownoflost@gmail.com</a><br><br>
+      &copy; 2023 Hometown of Lost Team · All Rights Reserved
+    </p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-hant-tw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>遊戲規則 — 失落之鄉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Serif+TC:wght@300;400;600;700;900&family=Cinzel+Decorative:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav id="mainNav">
+  <a class="nav-logo" href="../index.html">失落之鄉</a>
+  <ul class="nav-links">
+    <li><a href="../index.html#worldview">世界觀</a></li>
+    <li>
+      <a class="nav-dropdown-trigger" href="card.html" aria-haspopup="true" aria-expanded="false">
+        卡牌系列 <span class="caret">▾</span>
+      </a>
+      <div class="nav-dropdown" role="menu" aria-label="卡牌系列子選單">
+        <a href="001.html">殺戮革命系列</a>
+        <a href="002.html">無國界旅團系列</a>
+        <a href="003.html">德魯伊聯合部族系列</a>
+        <a href="004.html">百鬼夜行物語系列</a>
+        <a href="005.html">創世龍的後裔系列</a>
+        <a href="006.html">永夜族領土系列</a>
+        <a href="007.html">月神淨土系列</a>
+        <a href="008.html">盛大魔法師系列</a>
+        <a href="009.html">鋼鐵核心系列</a>
+        <a href="010.html">破陣兵團系列</a>
+      </div>
+    </li>
+    <li><a href="../index.html#rules">遊戲規則</a></li>
+    <li><a href="../index.html#story">背景故事</a></li>
+  </ul>
+</nav>
+
+<section class="page-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-tag">Game Rules</span>
+      <h2 class="section-title">遊戲規則</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+<div class="page-layout">
+    <!--規則選單-->
+    <div class="page-sidebar">
+      <a href="rules.html">機制介紹和遊戲準備</a><br>
+      <br>
+      &ensp;<font size="4">遊戲流程</font><br>
+      <a href="rules-roundprocess.html">回合流程</a><br>
+      <a href="rules-callprocess.html">召喚流程</a><br>
+      <a href="rules-fightprocess.html">戰鬥流程</a><br>
+      <a href="rules-useprocess.html"><font color="#cc8a3f">使用卡片效果流程</font></a><br>
+      <br>
+      <a href="rules-basicrules.html">基本規則</a><br>
+      <br>
+      <a href="rules-fightrules.html">戰鬥規則</a><br>
+      <br>
+      <a href="rules-effectrules.html">效果規則</a><br>
+      <br>
+
+    </div>
+
+    
+  
+    <div class="page-content">
+      <table cellpadding="10">
+        <tr >
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            先做使用前的所需動作，或等待描述的時機點。<br>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            宣告使用「對象卡名」效果的宣言。<br>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            在開始處理卡片效果前，雙方若有符合此時機的卡片效果要使用可以在這時機點使用。在此時使用卡片效果的行為稱為「連鎖使用」(後續的使用宣言不用喊出「連鎖」)。<br>
+            同一張卡的效果不能連鎖使用在同一個連鎖中，要等此次效果處理完。<br>
+            若沒有卡片效果連鎖使用，則直接進行下一步驟。
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            開始處理使用宣言中的卡片效果。在連鎖使用的宣言中，越晚提出使用宣言則越先處理效果。<br>
+            此時直至這串連鎖的效果處理完之前，雙方無法宣言使用卡片效果。<br>
+            事件卡效果在處理完後，將從事物區送至冥界。
+        </font>
+        </td>
+      </tr>
+      </table>
+
+    </div>
+  </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">失落之鄉</span>
+    <div class="footer-links">
+      <a href="../index.html#worldview">世界觀</a>
+      <a href="card.html">卡牌系列</a>
+      <a href="../index.html#rules">遊戲規則</a>
+      <a href="../index.html#story">背景故事</a>
+      <a href="card.html">卡牌圖鑑</a>
+      <a href="tactics.html">打法教學</a>
+    </div>
+    <p class="footer-meta">
+      聯絡方式：<a class="footer-email" href="mailto:hometownoflost@gmail.com">hometownoflost@gmail.com</a><br><br>
+      &copy; 2023 Hometown of Lost Team · All Rights Reserved
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+<script src="../main.js"></script>
+</body>
+</html>

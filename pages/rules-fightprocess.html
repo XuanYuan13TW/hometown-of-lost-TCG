@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-hant-tw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>遊戲規則 — 失落之鄉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Serif+TC:wght@300;400;600;700;900&family=Cinzel+Decorative:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav id="mainNav">
+  <a class="nav-logo" href="../index.html">失落之鄉</a>
+  <ul class="nav-links">
+    <li><a href="../index.html#worldview">世界觀</a></li>
+    <li>
+      <a class="nav-dropdown-trigger" href="card.html" aria-haspopup="true" aria-expanded="false">
+        卡牌系列 <span class="caret">▾</span>
+      </a>
+      <div class="nav-dropdown" role="menu" aria-label="卡牌系列子選單">
+        <a href="001.html">殺戮革命系列</a>
+        <a href="002.html">無國界旅團系列</a>
+        <a href="003.html">德魯伊聯合部族系列</a>
+        <a href="004.html">百鬼夜行物語系列</a>
+        <a href="005.html">創世龍的後裔系列</a>
+        <a href="006.html">永夜族領土系列</a>
+        <a href="007.html">月神淨土系列</a>
+        <a href="008.html">盛大魔法師系列</a>
+        <a href="009.html">鋼鐵核心系列</a>
+        <a href="010.html">破陣兵團系列</a>
+      </div>
+    </li>
+    <li><a href="../index.html#rules">遊戲規則</a></li>
+    <li><a href="../index.html#story">背景故事</a></li>
+  </ul>
+</nav>
+
+<section class="page-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-tag">Game Rules</span>
+      <h2 class="section-title">遊戲規則</h2>
+      <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+    </div>
+<div class="page-layout">
+    <!--規則選單-->
+    <div class="page-sidebar">
+      <a href="rules.html">機制介紹和遊戲準備</a><br>
+      <br>
+      &ensp;<font size="4">遊戲流程</font><br>
+      <a href="rules-roundprocess.html">回合流程</a><br>
+      <a href="rules-callprocess.html">召喚流程</a><br>
+      <a href="rules-fightprocess.html"><font color="#cc8a3f">戰鬥流程</font></a><br>
+      <a href="rules-useprocess.html">使用卡片效果流程</a><br>
+      <br>
+      <a href="rules-basicrules.html">基本規則</a><br>
+      <br>
+      <a href="rules-fightrules.html">戰鬥規則</a><br>
+      <br>
+      <a href="rules-effectrules.html">效果規則</a><br>
+      <br>
+
+    </div>
+
+    
+  
+    <div class="page-content">
+      <table cellpadding="10">
+        <tr >
+        <td valign="top"><font size="5" color="#FFFFF">戰鬥意願階段</font></td>
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            玩家選擇是否攻擊。首回合執行者只能選擇否。選擇否則跳到結束階段。<br>
+            <b>此階段雙方無法使用卡片效果。</b>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top"><font size="5" color="#FFFFF">戰鬥對象階段</font></td>
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            選擇我方場上1張英靈為「攻擊者」，以及對手場上1張英靈為「攻擊對象」。<br>
+            <b>此階段要在攻擊者和攻擊對象選完後才能使用效果，效果處理完後銜接戰鬥比較階段。</b>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top"><font size="5" color="#FFFFF">戰鬥比較階段</font></td>
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            攻擊者此時可選擇是否觸發特殊攻擊，之後攻擊者和攻擊對象計算力量，並且進行力量比較。<br>
+            <b>此階段雙方無法使用卡片效果。</b>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top"><font size="5" color="#FFFFF">戰鬥結算階段　　　</font></td>
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            攻擊者和攻擊對象的力量比較完後開始執行此階段。<br>
+            攻擊者的力量相比攻擊對象的力量，兩者力量的差值從攻擊對象的生命中扣除。若攻擊對象因為攻擊而生命歸零被送入冥界區時，攻擊對象的這情況稱為「被擊敗」；攻擊者的這情況稱為「擊敗攻擊對象」。<br>
+            若攻擊者的力量小於或等於攻擊對象，則攻擊對象不用損血。<br>
+            若兩者力量相同，則會於此階段一起被送入冥界，而攻擊對象會被視為「被擊敗」，攻擊者會被視為「擊敗攻擊對象」。<br>
+            <b>上述處理完才能在此階段使用卡片效果。</b>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+      <img src="images/流程圖案.png">
+
+      <table cellpadding="10">
+        <tr >
+        <td valign="top"><font size="5" color="#FFFFF">戰鬥結束階段</font></td>
+        <td valign="top">
+          <font size="4" color="#FFFFF">
+            執行回合的玩家不想繼續攻擊，或無法繼續戰鬥階段則直接銜接結束階段。<br>
+        </font>
+        </td>
+      </tr>
+      </table>
+
+    </div>
+  </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">失落之鄉</span>
+    <div class="footer-links">
+      <a href="../index.html#worldview">世界觀</a>
+      <a href="card.html">卡牌系列</a>
+      <a href="../index.html#rules">遊戲規則</a>
+      <a href="../index.html#story">背景故事</a>
+      <a href="card.html">卡牌圖鑑</a>
+      <a href="tactics.html">打法教學</a>
+    </div>
+    <p class="footer-meta">
+      聯絡方式：<a class="footer-email" href="mailto:hometownoflost@gmail.com">hometownoflost@gmail.com</a><br><br>
+      &copy; 2023 Hometown of Lost Team · All Rights Reserved
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+<script src="../main.js"></script>
+</body>
+</html>
